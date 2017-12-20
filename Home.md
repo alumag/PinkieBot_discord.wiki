@@ -9,4 +9,4 @@ Pinkie Pie is a cyber bot that can do cyber things!
 
 # Wiki
 ## contributing
-1. [https://github.com/MissLummie/PinkieBot_discord/wiki/pull-requests](pull requests)
+1. [pull requests](https://github.com/MissLummie/PinkieBot_discord/wiki/pull-requests)
