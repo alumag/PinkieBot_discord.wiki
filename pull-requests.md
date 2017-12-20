@@ -1,2 +1,2 @@
 ### Branches
-**name:** <feature/refactor/bug/improvement>-<description>
+**name:** <feature/refactor/bug/improvement> - \<description>
