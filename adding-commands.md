@@ -77,3 +77,4 @@ if all you write in the __doc__ of the function is what you want to be visible o
 
 ### and that's it
 from here it is all up to you :smile: 
+> PS: if you dont know the discord.py module you should take a look at [here](http://discordpy.readthedocs.io/en/latest/) before you start
