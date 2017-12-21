@@ -11,7 +11,7 @@ It can be a single file (like `SimplePlugin.py`) or multifile (like `Karma`) plu
 
 > When creating a multifile plugin, don't forget to add a `__init__.py` file and import all the files that inside it.
 
-## start write the command(s)
+## start writing the command(s)
 > Before you start: remember our convention (^^)
 
 ```python
